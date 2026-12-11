@@ -47,18 +47,17 @@ education:
       year: 2016
 
 # Social/Academic Networking
-# Social/Academic Networking
 social:
-  - icon: globe
-    icon_pack: fas
-    link: https://tasnim-jahan.github.io/
   - icon: linkedin
     icon_pack: fab
     link: http://www.linkedin.com/in/tasnim-jahan
   - icon: google-scholar
     icon_pack: ai
     link: https://scholar.google.com/citations?user=UluH2LsAAAAJ&hl=en
-
+  - icon: globe
+    icon_pack: fas
+    link: https://tasnim-jahan.github.io/
+    
 # Enter email to display Gravatar
 email: ''
 
