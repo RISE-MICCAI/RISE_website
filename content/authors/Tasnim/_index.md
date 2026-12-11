@@ -21,7 +21,7 @@ organizations:
     url: https://rise-miccai.org/
 
 # Short bio (displayed in user profile at end of posts)
-bio: Researcher from Bangladesh interested in computer vision, representation learning, and medical image computing.
+bio: Independent researcher interested in computer vision, machine learning, and medical imaging.
 
 interests:
   - Computer Vision
