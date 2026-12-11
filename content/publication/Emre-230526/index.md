@@ -2,7 +2,7 @@
 title: "Time Equivariant Representation Learning for Longitudinal Medical Images of Degenerative Diseases"
 authors:
 - Taha Emre
-date: "2026-05-30T00:00:00Z"
+date: "2026-05-23T16:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
