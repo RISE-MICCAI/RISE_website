@@ -47,22 +47,17 @@ education:
       year: 2016
 
 # Social/Academic Networking
+# Social/Academic Networking
 social:
-  - icon: envelope
-    icon_pack: fas
-    link: 'mailto:tasnimjahanjeny@gmail.com'
-  - icon: google-scholar
-    icon_pack: ai
-    link: https://scholar.google.com/citations?user=UluH2LsAAAAJ&hl=en
-  - icon: github
-    icon_pack: fab
-    link: https://github.com/Tasnim-Jahan
-  - icon: linkedin
-    icon_pack: fab
-    link: https://www.linkedin.com/in/tasnim-jahan/
   - icon: globe
     icon_pack: fas
     link: https://tasnim-jahan.github.io/
+  - icon: linkedin
+    icon_pack: fab
+    link: http://www.linkedin.com/in/tasnim-jahan
+  - icon: google-scholar
+    icon_pack: ai
+    link: https://scholar.google.com/citations?user=UluH2LsAAAAJ&hl=en
 
 # Enter email to display Gravatar
 email: ''
@@ -75,10 +70,4 @@ user_groups:
   - RISE Current Board
 ---
 
-Tasnim completed her MSc in Computer Science and Engineering with a specialization in Data Science at United International University, Bangladesh, graduating Summa Cum Laude. Previously, she obtained her bachelor's and master's degrees in Mathematics from Comilla University.
-
-Her research interests span computer vision, representation learning, few-shot learning, domain adaptation, and foundation models, with a particular focus on developing robust and generalizable methods for medical image analysis.
-
-She was a mentee in the RISE-MICCAI Mentorship Program (2025–2026) under the mentorship of Prof. Andrew P. King at King's College London and a recipient of the MICCAI Society RISE Travel Grant 2026. She ranked fifth in the LISA 2025 Challenge and presented her first-author research at the MLMI Workshop at MICCAI 2026.
-
-Tasnim serves as a reviewer for Biomedical Signal Processing and Control and MICCAI workshops. She also has experience teaching mathematics and served as a volunteer section leader for Stanford University's Code in Place program. She is passionate about research, teaching, mentorship, and promoting inclusive research opportunities.
+Tasnim Jahan is an independent researcher with a background in mathematics and computer science. Her research focuses on computer vision and machine learning, with a particular emphasis on medical imaging. She is interested in exploring representation learning, foundation models, and multimodal learning to develop robust and reliable AI methods for healthcare. Tasnim is a former RISE-MICCAI mentee and a recipient of the MICCAI Society RISE Travel Grant 2026. With a strong passion for teaching and mentorship, she is committed to supporting researchers from resource-limited settings and fostering a more inclusive and collaborative medical imaging community.
