@@ -78,7 +78,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - RISE Current Board
+  - RISE Past Board
 ---
 
 Alvaro Gonzalez-Jimenez is a Postdoctoral researcher at the University Hospital
